@@ -20,7 +20,6 @@ Entre los datos que devuelve el backend se incluyen:
 - **Spring Boot 3.3+**  
 - **Spring WebFlux** (para peticiones reactivas con WebClient)  
 - **Maven** como gestor de dependencias  
-- **Reactor / Mono** para programación reactiva
 
 ## Estructura del proyecto
 
